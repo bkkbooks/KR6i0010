@@ -1,0 +1,81 @@
+canonical_identifier: bkk:krp/KR6i0010/v1
+canonical_location: https://kanripo.org/bkk/KR6i0010/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說稱揚諸佛功德經
+  identifiers:
+    alt_id:
+    - T14n0434
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0434.xml
+    old_id: T14n0434
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 聖
+  label: 聖
+  source_xml_id: wit5
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0010_000.yaml, hash: 'sha256:59d3e1b0296dbf8356d906ac60c136beed1cc2736fc0853348301df4c491b583'}
+  - {seq: 1, filename: KR6i0010_001.yaml, hash: 'sha256:92f594bdccda632a0991dcc3f512b4f68ad2ba3a01615d74ae0ac6b220c13fea'}
+  - {seq: 2, filename: KR6i0010_002.yaml, hash: 'sha256:d0c2deb8697dca2101913a7b01ddfda726b287a9e6ebf50af7404772edfa5509'}
+  - {seq: 3, filename: KR6i0010_003.yaml, hash: 'sha256:e71608b5e296fbf299aa7bc7b6a98c7f3392cefec9e8a376d704d4432bb7413c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0010_001.markers.yaml, hash: 'sha256:2c553d0aed705a4c628795aae5363835d917f5f763e022608562c74ecfdfb79a'}
+  - {seq: 2, role: markers, filename: assets/KR6i0010_002.markers.yaml, hash: 'sha256:1680ce7d5ce5012ff71aa10278431f163a839db60ee23dcc64afe6727ee563f5'}
+  - {seq: 3, role: markers, filename: assets/KR6i0010_003.markers.yaml, hash: 'sha256:adb9d39bf5f64db7c04b6212e18608b076065e61c37f3f084b0c4e943d441d67'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0010_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 8760
+  label: 佛說稱揚諸佛功德經卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0010_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 7858
+  label: 佛說稱揚諸佛功德經卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0010_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 8464
+  label: 佛說稱揚諸佛功德經卷下
+  type: juan
+  level: 1
+hash: sha256:cfd6ee94ccec77616b6465182f00fbfca545f5a4d6fafc0a69eabe636cf85987
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
