@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0010/v1
 canonical_location: https://kanripo.org/bkk/KR6i0010/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說稱揚諸佛功德經
   identifiers:
@@ -37,14 +37,14 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0010_000.yaml, hash: 'sha256:59d3e1b0296dbf8356d906ac60c136beed1cc2736fc0853348301df4c491b583'}
-  - {seq: 1, filename: KR6i0010_001.yaml, hash: 'sha256:0c32e94a4a25155764a3adf2f0729087ca2bc5d99a7fa29fefbfaaef661228e6'}
-  - {seq: 2, filename: KR6i0010_002.yaml, hash: 'sha256:32f24cd21340be9f397447aaaa10c42460b1a60365f30b0db884043d84b5a93b'}
-  - {seq: 3, filename: KR6i0010_003.yaml, hash: 'sha256:dfe00b240f73ff7d2c10945addfe2a214066b42ff3829cc78310ad91024039d5'}
+  - {seq: 1, filename: KR6i0010_001.yaml, hash: 'sha256:ced973d559a725b3b923341c75fcdb6441613a5c82d3ea548edddffd445c25ef'}
+  - {seq: 2, filename: KR6i0010_002.yaml, hash: 'sha256:ad99be0ff454e976d7c79e62672361abe8986e74ba09c9f7ff48336c3187ba64'}
+  - {seq: 3, filename: KR6i0010_003.yaml, hash: 'sha256:ed40661be783b43f1457596144385086652fb086de9869a6a1000a946b1396e0'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0010_000.markers.yaml, hash: 'sha256:317a310ad34447955865e4b28370bc8e6874063da306de34d427d2e69235ccb3'}
-  - {seq: 1, role: markers, filename: assets/KR6i0010_001.markers.yaml, hash: 'sha256:2107cd0bd367126be8d812a9b7151b4dac51cb599d26ff72a4b2ce649a83443d'}
-  - {seq: 2, role: markers, filename: assets/KR6i0010_002.markers.yaml, hash: 'sha256:564e231da59173df3e5cc6054e13fd9b78748316c7fbb25ff8253314aad47367'}
-  - {seq: 3, role: markers, filename: assets/KR6i0010_003.markers.yaml, hash: 'sha256:f97eba8e8e445b44037455304ced5ac5adb889741b52d0e1f5ba5159a0b22beb'}
+  - {seq: 1, role: markers, filename: assets/KR6i0010_001.markers.yaml, hash: 'sha256:58812e5bcce1e9ccb3fcc1f5ca4ba1f351b9199722be1a3c0166949a7a2e0ccd'}
+  - {seq: 2, role: markers, filename: assets/KR6i0010_002.markers.yaml, hash: 'sha256:dbded836a8d08631b3a958336b92b327735a4327befce344f679debefa9e3c65'}
+  - {seq: 3, role: markers, filename: assets/KR6i0010_003.markers.yaml, hash: 'sha256:bc8937e3cf8b4d8c781c33a24659478147d4c4a57db52aec06aee31f0831c604'}
 table_of_contents:
 - ref:
     seq: 1
@@ -76,4 +76,7 @@ table_of_contents:
   label: 佛說稱揚諸佛功德經卷下
   type: juan
   level: 1
-hash: sha256:d61354ccb618d32c7107f2300d0a382d0f63998d1f666b13454ac6d95cdfb804
+hash: sha256:6dd096627396db81c1a418c14a64c8702279f982e8d0f4336eb11aae61faed56
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
